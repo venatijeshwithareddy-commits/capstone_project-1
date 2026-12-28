@@ -11,7 +11,7 @@ const app = express();
 // 1. CONFIGURATION
 // =====================================
 
-const PORT = 6000;
+const PORT = 5000;
 
 // MongoDB Atlas connection details
 const MONGO_URI =
@@ -25,7 +25,7 @@ const JWT_SECRET = "change_this_to_a_long_random_secret";
 // =====================================
 
 app.use(cors({
-    origin: "http://localhost:3000",
+    origin: "http://localhost:5173",
     credentials: true
 }));
 
